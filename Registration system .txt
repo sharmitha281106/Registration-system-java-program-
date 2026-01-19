@@ -1,0 +1,27 @@
+public class NameExtractor {
+    public static void main(String[] args) {
+        // Your list of names
+        String[] names = {"sathya", "Ramraj", "Narmatha", "savitha", "tamil", "pushparani", "deepika"};
+        
+        // The number of characters you want to display
+        int limit = 4;
+
+
+        System.out.println("Original Name -> Extracted Name");
+        System.out.println("-------------------------------");
+
+
+        for (String name : names) {
+            String shortName;
+            
+            // Safety check: ensure the name is long enough
+            if (name.length() >= limit) {
+                shortName = name.substring(0, limit);
+            } else {
+                shortName = name; // If name is "Ali", just keep "Ali"
+            }
+            
+            System.out.println(name + " -> " + shortName);
+        }
+    }
+}
